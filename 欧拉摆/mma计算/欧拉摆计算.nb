@@ -1,0 +1,291 @@
+(* Content-type: application/vnd.wolfram.mathematica *)
+
+(*** Wolfram Notebook File ***)
+(* http://www.wolfram.com/nb *)
+
+(* CreatedBy='Mathematica 13.1' *)
+
+(*CacheID: 234*)
+(* Internal cache information:
+NotebookFileLineBreakTest
+NotebookFileLineBreakTest
+NotebookDataPosition[       158,          7]
+NotebookDataLength[      9471,        283]
+NotebookOptionsPosition[      9073,        267]
+NotebookOutlinePosition[      9517,        285]
+CellTagsIndexPosition[      9474,        282]
+WindowFrame->Normal*)
+
+(* Beginning of Notebook Content *)
+Notebook[{
+Cell[BoxData[{
+ RowBox[{
+  RowBox[{"x", "=", 
+   RowBox[{
+    RowBox[{"r", "*", 
+     RowBox[{"Cos", "[", "\[Alpha]", "]"}]}], "+", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"n", "*", "l"}], "-", 
+       RowBox[{
+        FractionBox["1", "2"], "*", "l"}]}], ")"}], "*", 
+     RowBox[{"Cos", "[", "\[CurlyPhi]", "]"}]}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"y", "=", 
+   RowBox[{
+    RowBox[{"r", "*", 
+     RowBox[{"Sin", "[", "\[Alpha]", "]"}]}], "+", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"n", "*", "l"}], "-", 
+       RowBox[{
+        FractionBox["1", "2"], "*", "l"}]}], ")"}], "*", 
+     RowBox[{"Sin", "[", "\[CurlyPhi]", "]"}]}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"z", "=", 
+   RowBox[{
+    RowBox[{"R", "*", 
+     RowBox[{"Sin", "[", "\[Theta]", "]"}]}], "+", 
+    RowBox[{
+     RowBox[{"(", 
+      RowBox[{
+       RowBox[{"n", "*", "l"}], "-", 
+       RowBox[{
+        FractionBox["1", "2"], "*", "l"}]}], ")"}], "*", 
+     RowBox[{"Cos", "[", "\[Theta]", "]"}]}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"m", "=", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"i", "*", "s", "*", 
+      FractionBox[
+       RowBox[{"x", "-", 
+        RowBox[{"r", "*", 
+         RowBox[{"Cos", "[", "\[Alpha]", "]"}]}]}], 
+       RowBox[{"Surd", "[", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"x", "-", 
+             RowBox[{"r", "*", 
+              RowBox[{"Cos", "[", "\[Alpha]", "]"}]}]}], ")"}], "2"], "+", 
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"y", "-", 
+             RowBox[{"r", "*", 
+              RowBox[{"Sin", "[", "\[Alpha]", "]"}]}]}], ")"}], "2"], "+", 
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"z", "-", 
+             RowBox[{"R", "*", 
+              RowBox[{"Cos", "[", "\[Theta]", "]"}]}]}], ")"}], "2"]}], ",", 
+         "2"}], "]"}]]}], ",", 
+     RowBox[{"i", "*", "s", "*", 
+      FractionBox[
+       RowBox[{"y", "-", 
+        RowBox[{"r", "*", 
+         RowBox[{"Sin", "[", "\[Alpha]", "]"}]}]}], 
+       RowBox[{"Surd", "[", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"x", "-", 
+             RowBox[{"r", "*", 
+              RowBox[{"Cos", "[", "\[Alpha]", "]"}]}]}], ")"}], "2"], "+", 
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"y", "-", 
+             RowBox[{"r", "*", 
+              RowBox[{"Sin", "[", "\[Alpha]", "]"}]}]}], ")"}], "2"], "+", 
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"z", "-", 
+             RowBox[{"R", "*", 
+              RowBox[{"Cos", "[", "\[Theta]", "]"}]}]}], ")"}], "2"]}], ",", 
+         "2"}], "]"}]]}], ",", 
+     RowBox[{"i", "*", "s", "*", 
+      FractionBox[
+       RowBox[{"z", "-", 
+        RowBox[{"R", "*", 
+         RowBox[{"Cos", "[", "\[Theta]", "]"}]}]}], 
+       RowBox[{"Surd", "[", 
+        RowBox[{
+         RowBox[{
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"x", "-", 
+             RowBox[{"r", "*", 
+              RowBox[{"Cos", "[", "\[Alpha]", "]"}]}]}], ")"}], "2"], "+", 
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"y", "-", 
+             RowBox[{"r", "*", 
+              RowBox[{"Sin", "[", "\[Alpha]", "]"}]}]}], ")"}], "2"], "+", 
+          SuperscriptBox[
+           RowBox[{"(", 
+            RowBox[{"z", "-", 
+             RowBox[{"R", "*", 
+              RowBox[{"Cos", "[", "\[Theta]", "]"}]}]}], ")"}], "2"]}], ",", 
+         "2"}], "]"}]]}]}], "}"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"B", "=", 
+   RowBox[{"{", 
+    RowBox[{
+     RowBox[{"bx", "[", 
+      RowBox[{"x", ",", "y", ",", "z"}], "]"}], ",", 
+     RowBox[{"by", "[", 
+      RowBox[{"x", ",", "y", ",", "z"}], "]"}], ",", 
+     RowBox[{"bz", "[", 
+      RowBox[{"x", ",", "y", ",", "z"}], "]"}]}], "}"}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"U", "=", 
+   RowBox[{"-", 
+    RowBox[{"m", ".", "B"}]}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"F", "=", 
+   RowBox[{
+    RowBox[{"-", 
+     RowBox[{"Grad", "[", 
+      RowBox[{"U", ",", 
+       RowBox[{"{", 
+        RowBox[{"x", ",", "y", ",", "z"}], "}"}]}], "]"}]}], "/.", 
+    RowBox[{"{", 
+     RowBox[{
+      RowBox[{"x", "->", 
+       RowBox[{
+        RowBox[{"r", "*", 
+         RowBox[{"Cos", "[", "\[Alpha]", "]"}]}], "+", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"n", "*", "l"}], "-", 
+           RowBox[{
+            FractionBox["1", "2"], "*", "l"}]}], ")"}], "*", 
+         RowBox[{"Cos", "[", "\[CurlyPhi]", "]"}]}]}]}], ",", 
+      RowBox[{"y", "->", 
+       RowBox[{
+        RowBox[{"r", "*", 
+         RowBox[{"Sin", "[", "\[Alpha]", "]"}]}], "+", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"n", "*", "l"}], "-", 
+           RowBox[{
+            FractionBox["1", "2"], "*", "l"}]}], ")"}], "*", 
+         RowBox[{"Sin", "[", "\[CurlyPhi]", "]"}]}]}]}], ",", 
+      RowBox[{"z", "->", 
+       RowBox[{
+        RowBox[{"R", "*", 
+         RowBox[{"Sin", "[", "\[Theta]", "]"}]}], "+", 
+        RowBox[{
+         RowBox[{"(", 
+          RowBox[{
+           RowBox[{"n", "*", "l"}], "-", 
+           RowBox[{
+            FractionBox["1", "2"], "*", "l"}]}], ")"}], "*", 
+         RowBox[{"Cos", "[", "\[Theta]", "]"}]}]}]}]}], "}"}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"F", "=", 
+   RowBox[{"-", 
+    RowBox[{"Grad", "[", 
+     RowBox[{"U", ",", 
+      RowBox[{"{", 
+       RowBox[{"x", ",", "y", ",", "z"}], "}"}]}], "]"}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"M", "=", 
+   RowBox[{"m", "\[Cross]", "B"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"F", ".", 
+   RowBox[{"{", 
+    RowBox[{"1", ",", "0", ",", "0"}], "}"}]}], ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"FR", "=", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"F", ".", 
+      RowBox[{"{", 
+       RowBox[{"1", ",", "0", ",", "0"}], "}"}]}], "*", " ", 
+     RowBox[{"Cos", "[", "\[CurlyPhi]", "]"}]}], "+", 
+    RowBox[{
+     RowBox[{"F", ".", 
+      RowBox[{"{", 
+       RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], " ", "*", 
+     RowBox[{"Sin", "[", "\[CurlyPhi]", "]"}]}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"F\[CurlyPhi]", "=", 
+   RowBox[{
+    RowBox[{
+     RowBox[{"-", 
+      RowBox[{"F", ".", 
+       RowBox[{"{", 
+        RowBox[{"1", ",", "0", ",", "0"}], "}"}]}]}], " ", "*", 
+     RowBox[{"Sin", "[", "\[CurlyPhi]", "]"}]}], "+", 
+    RowBox[{
+     RowBox[{"F", ".", 
+      RowBox[{"{", 
+       RowBox[{"0", ",", "1", ",", "0"}], "}"}]}], " ", "*", 
+     RowBox[{"Cos", "[", "\[CurlyPhi]", "]"}]}]}]}], 
+  ";"}], "\[IndentingNewLine]", 
+ RowBox[{
+  RowBox[{"Fz", "=", 
+   RowBox[{"F", ".", 
+    RowBox[{"{", 
+     RowBox[{"0", ",", "0", ",", "1"}], "}"}]}]}], 
+  ";"}], "\[IndentingNewLine]"}], "Input",
+ CellChangeTimes->{{3.8976880472874355`*^9, 3.8976881082432137`*^9}, 
+   3.8976881796313305`*^9, {3.897688835096568*^9, 3.897688899076526*^9}, {
+   3.8976894636975985`*^9, 3.897689470023017*^9}, {3.8976895831217966`*^9, 
+   3.897689699931419*^9}, {3.897689758058949*^9, 3.8976897867198334`*^9}, {
+   3.897690097587556*^9, 3.897690127950572*^9}, {3.8976902887377453`*^9, 
+   3.89769031610023*^9}, {3.897690799027486*^9, 3.897690812211459*^9}, {
+   3.8976914447098775`*^9, 3.897691444975582*^9}, {3.8977004166162243`*^9, 
+   3.8977004502144775`*^9}, {3.897700490387453*^9, 3.89770049055942*^9}, {
+   3.897700592548225*^9, 3.897700663704395*^9}, 3.8977007380290813`*^9, {
+   3.8977694017905827`*^9, 3.8977694140837955`*^9}, {3.8977700507686806`*^9, 
+   3.8977700635988226`*^9}, 3.897770203895096*^9, {3.8977720944822097`*^9, 
+   3.8977721306230316`*^9}, {3.89777285229874*^9, 3.897772896400118*^9}, 
+   3.8977738407803555`*^9, {3.897773937077586*^9, 3.8977739494925237`*^9}, {
+   3.8977740216741114`*^9, 3.897774062273659*^9}, {3.89777412158039*^9, 
+   3.8977741833921375`*^9}, {3.897774219576583*^9, 3.897774268564128*^9}, {
+   3.897774350351863*^9, 3.897774355086645*^9}, 3.897774443055505*^9, 
+   3.8977765104112206`*^9, {3.897909078692725*^9, 3.8979091446644945`*^9}, {
+   3.898165933336071*^9, 3.898165934301405*^9}, {3.8981659990718374`*^9, 
+   3.8981660428089128`*^9}, {3.8981661248432503`*^9, 3.8981661926207323`*^9}},
+ CellLabel->
+  "In[442]:=",ExpressionUUID->"0049fbbf-2570-41ef-8a4a-f8b864535285"]
+},
+WindowSize->{1269., 726.5},
+WindowMargins->{{0, Automatic}, {Automatic, 0}},
+Magnification:>0.8 Inherited,
+FrontEndVersion->"13.1 for Microsoft Windows (64-bit) (2022\:5e746\:670816\
+\:65e5)",
+StyleDefinitions->"Default.nb",
+ExpressionUUID->"9024bd11-71c6-4406-b370-45085416ca18"
+]
+(* End of Notebook Content *)
+
+(* Internal cache information *)
+(*CellTagsOutline
+CellTagsIndex->{}
+*)
+(*CellTagsIndex
+CellTagsIndex->{}
+*)
+(*NotebookFileOutline
+Notebook[{
+Cell[558, 20, 8511, 245, 400, "Input",ExpressionUUID->"0049fbbf-2570-41ef-8a4a-f8b864535285"]
+}
+]
+*)
+

@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.mp4 filter=lfs diff=lfs merge=lfs -text
+欧拉摆/mma计算/欧拉摆（控制theta2）(可调参数组2).nb filter=lfs diff=lfs merge=lfs -text
+欧拉摆（国赛1稿）.pptx filter=lfs diff=lfs merge=lfs -text
+磁通密度模.mph filter=lfs diff=lfs merge=lfs -text
